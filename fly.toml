@@ -1,6 +1,6 @@
 app = "quack-umami"
 primary_region = "arn"
-swap_size_mb = 512
+swap_size_mb = 1024
 
 [env]
   DATABASE_URL = "postgresql://postgres@localhost:5432/postgres"
@@ -18,4 +18,4 @@ swap_size_mb = 512
   min_machines_running = 0
 
 [[vm]]
-  memory = "512mb"
+  memory = "256mb"
