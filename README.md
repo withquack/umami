@@ -1,6 +1,6 @@
-An internal tool used by ducks high and low at [QuackHost].
-
 Developed by [Umami], and hosted on [Fly.io].
+
+An internal tool used by ducks high and low at [QuackHost].
 
 Umami is an open-source alternative to Google Analytics.
 
