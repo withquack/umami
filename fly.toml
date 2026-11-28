@@ -4,6 +4,7 @@ swap_size_mb = 1024
 
 [env]
   DATABASE_URL = "postgresql://postgres@localhost:5432/postgres"
+  PRIVATE_MODE = "1"   # no telemetry pixel, update checks or DuckDuckGo favicons
 
 [mounts]
   source = "pgdata"
