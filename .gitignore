@@ -1,2 +1,9 @@
+# Secrets, which live in fly secrets or Cloudflare
+.env
+.env.*
+
+# Editors and systems
 .idea/
+*.iml
 .vscode/
+.DS_Store
